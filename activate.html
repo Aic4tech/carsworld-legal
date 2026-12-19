@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تفعيل عالم السيارات بين ايديك</title></head>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<h2>عالم السيارات بين ايديك 🚗</h2>
+<p>جارٍ فتح التطبيق وتفعيل حسابك تلقائياً…</p>
+<p><a id="open" href="#" style="font-size:20px">دوس هنا لو التطبيق ما فتحش لوحده</a></p>
+<script>
+var q=window.location.search;
+var pair=new URLSearchParams(q).get('pair');
+var target=(pair?'carsworld://pair':'carsworld://activate')+q;
+document.getElementById('open').href=target;
+window.location.href=target;
+</script></body></html>
